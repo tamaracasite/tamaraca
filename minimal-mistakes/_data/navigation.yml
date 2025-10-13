@@ -1,0 +1,11 @@
+main:
+  - title: "Accueil"
+    url: /
+  - title: "Histoire"
+    url: /histoire/
+  - title: "Les cours"
+    url: /les-cours/
+  - title: "Loas"
+    url: /loas/
+  - title: "Contact"
+    url: /contact/
